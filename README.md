@@ -69,6 +69,8 @@ The release APK is written to `androidApp/build/outputs/apk/release/`. Keep sign
 
 ## Youxiahui (游侠汇)
 
+**`AD`** · Advertisement
+
 Youxiahui is a mobile community for discovering apps and games and sharing what you find. Daily picks and curated collections help you find software for work, study, and entertainment. The community brings together discussions on Android, software, gaming, digital technology, and photography.
 
 The app connects discovery with everyday community activity. You can follow discussions, check replies and system notices in the inbox, and browse posts, replies, and collections from the profile. Check-ins and tasks earn **Chivalry Points** (侠义值), which count toward levels and benefits. The wardrobe lets you browse and preview avatar frames, medals, and other profile decorations.
