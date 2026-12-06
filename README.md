@@ -6,6 +6,14 @@
 - **多媒体对话** · 发送图片和视频，在对话内查看上传进度，打开独立预览页。
 - **个人中心** · 登录后管理个人资料、查看通知、使用邀请码或兑换码，以及查看会员套餐和权益。
 
+## App 实际截图
+
+| 大模型 | 聊天页 | 我的 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/models.png" alt="大模型页的分类、模板轮播和列表" width="240"> | <img src="docs/screenshots/chat.png" alt="AI 剧情短片的聊天页与分镜示例" width="240"> | <img src="docs/screenshots/profile.png" alt="我的页面的会员和个人中心入口" width="240"> |
+
+截图来自 Android 模拟器，聊天内容为演示数据。
+
 ## Android 开发
 
 - 应用包名 `com.tianjing.ai`，最低支持 Android 7.0（API 24）。
