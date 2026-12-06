@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="chat-photos" path="chat-captures/" />
+    <cache-path name="chat-videos" path="chat-videos/" />
+    <cache-path name="app-updates" path="app-updates/" />
+</paths>

@@ -1,0 +1,9 @@
+<resources>
+    <item name="account_request_progress" type="id" />
+    <item name="login_transition" type="id" />
+    <item name="redemption_input" type="id" />
+    <item name="redemption_ticket_input" type="id" />
+    <item name="algorithm_disclosure_scroll" type="id" />
+    <item name="invite_friends_scroll" type="id" />
+    <item name="login_data_notice" type="id" />
+</resources>

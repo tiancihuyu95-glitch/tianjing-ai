@@ -1,0 +1,46 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/agent_mascot_pose">
+    <target android:name="body">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:duration="1700" android:repeatCount="infinite"
+                android:repeatMode="reverse" android:interpolator="@android:interpolator/accelerate_decelerate">
+                <propertyValuesHolder android:propertyName="translateY" android:valueType="floatType"
+                    android:valueFrom="0" android:valueTo="-4.5" />
+                <propertyValuesHolder android:propertyName="rotation" android:valueType="floatType"
+                    android:valueFrom="0" android:valueTo="-3" />
+                <propertyValuesHolder android:propertyName="scaleY" android:valueType="floatType"
+                    android:valueFrom="1" android:valueTo="0.977" />
+            </objectAnimator>
+        </aapt:attr>
+    </target>
+    <target android:name="gaze">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:duration="6200" android:repeatCount="infinite"
+                android:interpolator="@android:interpolator/linear">
+                <propertyValuesHolder android:propertyName="translateX" android:valueType="floatType">
+                    <keyframe android:fraction="0" android:value="0" />
+                    <keyframe android:fraction="0.04" android:value="0" />
+                    <keyframe android:fraction="0.14" android:value="-36" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="0.46" android:value="-36" />
+                    <keyframe android:fraction="0.59" android:value="-63" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="0.72" android:value="-63" />
+                    <keyframe android:fraction="0.86" android:value="0" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="1" android:value="0" />
+                </propertyValuesHolder>
+                <propertyValuesHolder android:propertyName="translateY" android:valueType="floatType">
+                    <keyframe android:fraction="0" android:value="0" />
+                    <keyframe android:fraction="0.14" android:value="0" />
+                    <keyframe android:fraction="0.25" android:value="62" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="0.46" android:value="62" />
+                    <keyframe android:fraction="0.59" android:value="-2" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="0.72" android:value="-2" />
+                    <keyframe android:fraction="0.86" android:value="0" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                    <keyframe android:fraction="1" android:value="0" />
+                </propertyValuesHolder>
+            </objectAnimator>
+        </aapt:attr>
+    </target>
+    <target android:name="leftEye" android:animation="@animator/agent_mascot_blink" />
+    <target android:name="rightEye" android:animation="@animator/agent_mascot_blink" />
+</animated-vector>

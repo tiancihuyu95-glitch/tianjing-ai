@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>推送通知设置</title>
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="20" y2="21">
+      <stop stop-color="#D1F2FF"/>
+      <stop offset="1" stop-color="#ADB4FF"/>
+    </linearGradient>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#4EA5FF"/>
+      <stop offset="1" stop-color="#6151E2"/>
+    </linearGradient>
+    <linearGradient id="detail" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="19" y2="19">
+      <stop stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#DDE7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M9.45 19.2h5.1a2.55 2.55 0 0 1-5.1 0Z" fill="url(#accent)"/>
+  <path d="M12 2.7a5.7 5.7 0 0 1 5.7 5.7v2.45c0 1.55.52 2.85 1.56 4.16l.76.96a1.08 1.08 0 0 1-.84 1.76H4.82a1.08 1.08 0 0 1-.84-1.76l.76-.96C5.78 13.7 6.3 12.4 6.3 10.85V8.4A5.7 5.7 0 0 1 12 2.7Z" fill="url(#main)"/>
+  <path d="M8.48 11.25V8.7a3.65 3.65 0 0 1 2.1-3.28" fill="none" stroke="url(#detail)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.84"/>
+  <path d="M21.7 6.3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" fill="url(#accent)"/>
+</svg>

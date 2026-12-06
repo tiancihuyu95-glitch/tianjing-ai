@@ -1,0 +1,36 @@
+<resources>
+    <color name="brand_google_blue">#4285F4</color>
+    <color name="agent_mascot_body">#000000</color>
+    <color name="agent_mascot_eyes">#FFFFFF</color>
+    <color name="launcher_background">#061331</color>
+    <color name="launch_artwork_background">#FEFEFE</color>
+    <color name="carrier_agreement_surface">#F7F7F7</color>
+    <color name="page_background">#F5F8FE</color>
+    <color name="page_accent_start">#334285F4</color>
+    <color name="surface_outline">#E8EBEF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_divider">@color/surface_outline</color>
+    <color name="glass_rail_tint">#F2F4F7</color>
+    <color name="glass_rail_outline">#20233449</color>
+    <color name="glass_lens_tint">#24364B</color>
+    <color name="glass_tab_selected">#1466D4</color>
+    <color name="glass_tab_idle">#263446</color>
+    <color name="tab_models_selected">#5283F0</color>
+    <color name="membership_comparison_page">@color/page_background</color>
+    <color name="membership_comparison_primary">#242932</color>
+    <color name="membership_comparison_secondary">#56616E</color>
+    <color name="membership_comparison_accent">#1D60C5</color>
+    <color name="membership_comparison_toolbar">@color/card_background</color>
+    <color name="membership_comparison_row">@color/card_background</color>
+    <color name="membership_comparison_alternate_row">#F2F4F7</color>
+    <color name="membership_comparison_border">@color/surface_outline</color>
+    <color name="membership_comparison_pro_column">#ECF3FF</color>
+    <color name="membership_comparison_pro_border">#C9D8EF</color>
+    <color name="membership_comparison_unavailable">#738092</color>
+    <color name="login_primary">#182640</color>
+    <color name="login_secondary">#435773</color>
+    <color name="login_accent">#2258CE</color>
+    <color name="login_agreement">@color/login_secondary</color>
+    <color name="login_agreement_link">@color/login_accent</color>
+    <color name="login_agreement_outline">#8B9CB7</color>
+</resources>

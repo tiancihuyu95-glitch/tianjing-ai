@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>外观设置</title>
+  <defs>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#4EA5FF"/>
+      <stop offset="1" stop-color="#6151E2"/>
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="20" y2="21">
+      <stop stop-color="#D1F2FF"/>
+      <stop offset="1" stop-color="#ADB4FF"/>
+    </linearGradient>
+    <linearGradient id="detail" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="19" y2="19">
+      <stop stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#DDE7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 2.6a9.4 9.4 0 1 1 0 18.8 9.4 9.4 0 0 1 0-18.8Z" fill="url(#main)"/>
+  <path d="M12 4.15a7.85 7.85 0 0 0 0 15.7Z" fill="url(#accent)"/>
+  <path d="M12 6.35v11.3" fill="none" stroke="url(#detail)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+  <path d="M17.5 8.4a3.55 3.55 0 1 0 1.45 5.82 3.15 3.15 0 0 1-1.45-5.82Z" fill="url(#detail)"/>
+  <path d="M7.55 12a1.45 1.45 0 1 1 2.9 0 1.45 1.45 0 0 1-2.9 0Z" fill="url(#main)"/>
+  <path d="M9 8.85v.72m0 4.86v.72M5.9 12h.7m4.8 0h.55" fill="none" stroke="url(#main)" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

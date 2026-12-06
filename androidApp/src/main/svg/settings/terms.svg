@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>使用条款</title>
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="20" y2="21">
+      <stop stop-color="#D1F2FF"/>
+      <stop offset="1" stop-color="#ADB4FF"/>
+    </linearGradient>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#4EA5FF"/>
+      <stop offset="1" stop-color="#6151E2"/>
+    </linearGradient>
+    <linearGradient id="detail" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="19" y2="19">
+      <stop stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#DDE7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M7.3 2.9h8.45l4.5 4.5v10.5a1.9 1.9 0 0 1-1.9 1.9H7.3a1.9 1.9 0 0 1-1.9-1.9V4.8a1.9 1.9 0 0 1 1.9-1.9Z" fill="url(#accent)"/>
+  <path d="M5.6 5.1h7.3l4.35 4.35v9.8a2 2 0 0 1-2 2H5.6a2 2 0 0 1-2-2V7.1a2 2 0 0 1 2-2Z" fill="url(#main)"/>
+  <path d="M12.9 5.1v3.35c0 .55.45 1 1 1h3.35Z" fill="url(#accent)"/>
+  <path d="M7.15 12h6.65m-6.65 3.05h6.65m-6.65 3.05h4.4" fill="none" stroke="url(#detail)" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>进入设置项</title>
+  <defs>
+    <linearGradient id="nav" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#759CDE"/>
+      <stop offset="1" stop-color="#686FC6"/>
+    </linearGradient>
+  </defs>
+  <path d="m9 6.5 5.6 5.5L9 17.5" fill="none" stroke="url(#nav)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

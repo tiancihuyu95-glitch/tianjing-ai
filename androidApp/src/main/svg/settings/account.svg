@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>账号管理</title>
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="20" y2="21">
+      <stop stop-color="#D1F2FF"/>
+      <stop offset="1" stop-color="#ADB4FF"/>
+    </linearGradient>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#4EA5FF"/>
+      <stop offset="1" stop-color="#6151E2"/>
+    </linearGradient>
+    <linearGradient id="detail" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="19" y2="19">
+      <stop stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#DDE7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M6.7 3.4h11.8A2.5 2.5 0 0 1 21 5.9v10.7a2.6 2.6 0 0 1-2.6 2.6H6.6A2.6 2.6 0 0 1 4 16.6V6.1a2.7 2.7 0 0 1 2.7-2.7Z" fill="url(#accent)"/>
+  <path d="M4.8 5.5h12A2.7 2.7 0 0 1 19.5 8.2v10.2a2.7 2.7 0 0 1-2.7 2.7h-12a2.7 2.7 0 0 1-2.7-2.7V8.2a2.7 2.7 0 0 1 2.7-2.7Z" fill="url(#main)"/>
+  <path d="M11.35 10.9a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0ZM5.55 17.2a3 3 0 0 1 3-3h1.4a3 3 0 0 1 3 3v.45h-7.4Z" fill="url(#detail)"/>
+  <path d="M14.7 10.5h2.1m-2.1 3.1h1.65" fill="none" stroke="url(#detail)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+</svg>

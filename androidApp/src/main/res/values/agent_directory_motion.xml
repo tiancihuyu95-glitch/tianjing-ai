@@ -1,0 +1,6 @@
+<resources>
+    <style name="AgentDirectoryMotion">
+        <item name="android:windowEnterAnimation">@anim/agent_drawer_enter</item>
+        <item name="android:windowExitAnimation">@anim/agent_drawer_exit</item>
+    </style>
+</resources>

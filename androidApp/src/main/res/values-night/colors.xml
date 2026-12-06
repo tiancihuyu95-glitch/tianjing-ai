@@ -1,0 +1,31 @@
+<resources>
+    <color name="agent_mascot_body">#FFFFFF</color>
+    <color name="agent_mascot_eyes">#151518</color>
+    <color name="page_background">#151515</color>
+    <color name="page_accent_start">#00000000</color>
+    <color name="surface_outline">#393939</color>
+    <color name="card_background">#333333</color>
+    <color name="card_divider">#4B4B4B</color>
+    <color name="glass_rail_tint">@color/page_background</color>
+    <color name="glass_rail_outline">#44FFFFFF</color>
+    <color name="glass_lens_tint">#BDBDBD</color>
+    <color name="glass_tab_selected">#8ABDFF</color>
+    <color name="glass_tab_idle">#FFFFFF</color>
+    <color name="membership_comparison_page">#202021</color>
+    <color name="membership_comparison_primary">#EDEDEE</color>
+    <color name="membership_comparison_secondary">#B6B6BB</color>
+    <color name="membership_comparison_accent">#4285FF</color>
+    <color name="membership_comparison_toolbar">#171718</color>
+    <color name="membership_comparison_row">#151516</color>
+    <color name="membership_comparison_alternate_row">#232324</color>
+    <color name="membership_comparison_border">#39393B</color>
+    <color name="membership_comparison_pro_column">#111112</color>
+    <color name="membership_comparison_pro_border">#303033</color>
+    <color name="membership_comparison_unavailable">#747477</color>
+    <color name="login_primary">#FFFFFF</color>
+    <color name="login_secondary">#9B9CAF</color>
+    <color name="login_accent">#A1BBFF</color>
+    <color name="login_agreement">@color/login_primary</color>
+    <color name="login_agreement_link">@color/login_primary</color>
+    <color name="login_agreement_outline">@color/login_primary</color>
+</resources>

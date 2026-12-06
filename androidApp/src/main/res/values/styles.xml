@@ -1,0 +1,44 @@
+<resources>
+    <style name="AppThemeBase" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/page_background</item>
+        <item name="android:fontFamily">@font/alimama_fangyuan</item>
+        <item name="fontFamily">@font/alimama_fangyuan</item>
+        <item name="colorAccent">@color/glass_tab_selected</item>
+    </style>
+
+    <style name="AppTheme" parent="AppThemeBase" />
+
+    <style name="AgentChoiceDialogTheme" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="colorAccent">@color/brand_google_blue</item>
+        <item name="colorControlActivated">@color/brand_google_blue</item>
+        <item name="android:colorAccent">@color/brand_google_blue</item>
+        <item name="android:colorControlActivated">@color/brand_google_blue</item>
+    </style>
+
+    <style name="TranslucentPageTheme" parent="AppTheme">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="CreationSheetTheme" parent="AppTheme">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="LaunchThemeBase" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/launch_artwork_background</item>
+        <item name="android:statusBarColor">@color/launch_artwork_background</item>
+        <item name="android:navigationBarColor">@color/launch_artwork_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="LaunchTheme" parent="LaunchThemeBase" />
+</resources>

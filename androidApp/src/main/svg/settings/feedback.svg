@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>意见反馈</title>
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="20" y2="21">
+      <stop stop-color="#D1F2FF"/>
+      <stop offset="1" stop-color="#ADB4FF"/>
+    </linearGradient>
+    <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+      <stop stop-color="#4EA5FF"/>
+      <stop offset="1" stop-color="#6151E2"/>
+    </linearGradient>
+    <linearGradient id="detail" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="19" y2="19">
+      <stop stop-color="#F9FCFF"/>
+      <stop offset="1" stop-color="#DDE7FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.1 5.6h9.5a4.5 4.5 0 0 1 4.5 4.5v2a4.5 4.5 0 0 1-4.5 4.5h-2l-3.4 2.7c-.35.28-.83.04-.83-.4v-2.3H8.1a4.5 4.5 0 0 1-4.5-4.5v-2a4.5 4.5 0 0 1 4.5-4.5Z" fill="url(#accent)"/>
+  <path d="M6.6 3.9h7.2a4.6 4.6 0 0 1 4.6 4.6v3a4.6 4.6 0 0 1-4.6 4.6H9.9l-4 3.27c-.4.33-.99.05-.99-.47v-3.15A4.6 4.6 0 0 1 2 11.5v-3a4.6 4.6 0 0 1 4.6-4.6Z" fill="url(#main)"/>
+  <path d="M6.05 9.05h8.3m-8.3 3.1h5.15" fill="none" stroke="url(#detail)" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

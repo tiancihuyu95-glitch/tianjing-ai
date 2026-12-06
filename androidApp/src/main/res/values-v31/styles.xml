@@ -1,0 +1,8 @@
+<resources>
+    <style name="LaunchThemeNative" parent="LaunchThemeBase">
+        <item name="android:windowSplashScreenBackground">@color/launch_artwork_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="LaunchTheme" parent="LaunchThemeNative" />
+</resources>
