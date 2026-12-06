@@ -49,7 +49,7 @@ python3 dev/mock_api.py
 ./gradlew :androidApp:installDebug -PappDemo=true
 ```
 
-打开 **天境 AI 演示**（`com.tianjing.ai.demo`），同意隐私提示后，使用 `demo@example.test` 或 `13800000000` 登录，验证码为 `123456`。可进入模板、发送文本消息或体验 ¥0 演示会员订单。服务返回示例回复、在内存中保存演示数据，并在本地模拟结算。重启服务可清空数据，之后重新登录即可。
+打开 **天境 AI 演示**（`com.tianjing.ai.demo`），同意隐私提示后，使用 `demo@example.test` 或 `13800000000` 登录，验证码为 `123456`。可进入模板、发送文本和图片、打开图片预览，或体验 ¥0 演示会员订单。服务返回示例回复、在内存中保存演示数据，并在本地模拟结算。重启服务可清空数据，之后重新登录即可。[演示 API 与可运行示例](docs/demo-api.zh-CN.md)
 
 如果使用 USB 连接的 Android 设备，先运行 `adb reverse tcp:8765 tcp:8765`，再在安装命令后加上 `-PappApiUrl=http://127.0.0.1:8765`。
 
@@ -63,7 +63,7 @@ python3 dev/mock_api.py
 
 ### 自动化检查
 
-GitHub Actions 自动构建调试 APK、运行 Android 单元测试和演示 API 测试，并执行 Android Lint。Lint 基线记录现有错误，新增的错误会使检查失败。每次运行都可下载构建产物和检查报告。GitHub Releases 提供单独签名的正式 APK。
+GitHub Actions 自动构建调试 APK、运行 Android 单元测试和演示 API 测试，并执行 Android Lint。遇到 Lint 错误时构建会失败。每次运行都可下载构建产物和检查报告。GitHub Releases 提供单独签名的正式 APK。
 
 ## 正式包构建
 

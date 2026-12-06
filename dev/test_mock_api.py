@@ -1,10 +1,15 @@
 import json
+from base64 import b64decode
 from threading import Thread
 import unittest
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from mock_api import APP, DEMO_CODE, DemoServer
+
+SAMPLE_PNG = b64decode(
+    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jp1sAAAAASUVORK5CYII="
+)
 
 
 class MockApiTests(unittest.TestCase):
@@ -17,11 +22,12 @@ class MockApiTests(unittest.TestCase):
         self.addCleanup(self.server.shutdown)
         self.token = ""
 
-    def request(self, path, body=None):
+    def request(self, path, body=None, content_type="application/json"):
         headers = {"Authorization": f"Bearer {self.token}"} if self.token else {}
         if body is not None:
-            headers["Content-Type"] = "application/json"
-            body = json.dumps(body).encode()
+            headers["Content-Type"] = content_type
+            if content_type == "application/json":
+                body = json.dumps(body).encode()
         request = Request(f"http://127.0.0.1:{self.server.server_port}{path}", data=body, headers=headers)
         with urlopen(request, timeout=5) as response:
             if response.headers.get_content_type() == "application/json":
@@ -53,6 +59,43 @@ class MockApiTests(unittest.TestCase):
         self.request(reply, {})
         saved = self.request(f"{messages}?after={message_id}")["items"]
         self.assertEqual([row["role"] for row in saved], ["assistant"])
+
+    def upload_image(self, payload=SAMPLE_PNG):
+        boundary = "tj-demo-upload"
+        metadata = '{"requestKey":"sample-image","templateId":"demo-3","text":""}'
+        # An iterable uses chunked transfer like the Android multipart request.
+        chunks = [
+            f'--{boundary}\r\nContent-Disposition: form-data; name="metadata"\r\n\r\n{metadata}\r\n'.encode(),
+            f'--{boundary}\r\nContent-Disposition: form-data; name="attachment"; filename="sample.png"\r\n'
+            'Content-Type: application/octet-stream\r\n\r\n'.encode(),
+            payload,
+            f'\r\n--{boundary}--\r\n'.encode(),
+        ]
+        return self.request(
+            f"{APP}/conversations/images/messages", chunks, f"multipart/form-data; boundary={boundary}",
+        )
+
+    def test_chunked_image_upload_and_preview_from_history(self):
+        self.login()
+        messages = f"{APP}/conversations/images/messages"
+        upload = self.upload_image()
+        self.assertEqual(self.upload_image(), upload)
+        self.request(f"{messages}/{upload['messageId']}/reply", {})
+        user, reply = self.request(messages)["items"]
+        self.assertEqual(user["attachmentName"], "sample.png")
+        self.assertEqual(user["mime"], "image/png")
+        self.assertEqual(reply["role"], "assistant")
+        self.assertEqual(len(self.server.images), 1)
+        self.token = ""
+        self.assertEqual(self.request(user["attachmentUrl"]), SAMPLE_PNG)
+
+    def test_upload_rejects_non_image_payload(self):
+        self.login()
+        with self.assertRaises(HTTPError) as rejected:
+            self.upload_image(b"not an image")
+        self.addCleanup(rejected.exception.close)
+        self.assertEqual(rejected.exception.code, 415)
+        self.assertEqual(self.request(f"{APP}/conversations/images/messages")["items"], [])
 
     def test_free_checkout_is_idempotent(self):
         self.login()

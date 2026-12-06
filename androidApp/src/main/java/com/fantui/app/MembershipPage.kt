@@ -33,6 +33,7 @@ import android.widget.Toast
 import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.graphics.ColorUtils
 import androidx.core.graphics.Insets
+import androidx.core.widget.TextViewCompat
 import com.bumptech.glide.Glide
 import androidx.core.view.doOnLayout
 import kotlin.math.abs
@@ -585,14 +586,14 @@ internal class MembershipPage(
             }, LinearLayout.LayoutParams(MATCH_PARENT, dp(18)))
             addView(text(plan.credits, 23f, Color.WHITE, bold = true).apply {
                 maxLines = 1
-                setAutoSizeTextTypeUniformWithConfiguration(9, 23, 1, TypedValue.COMPLEX_UNIT_SP)
+                TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 9, 23, 1, TypedValue.COMPLEX_UNIT_SP)
             }, LinearLayout.LayoutParams(MATCH_PARENT, dp(29)))
             addView(text("到账算力", 9f, tint), LinearLayout.LayoutParams(MATCH_PARENT, dp(14)))
             addView(View(context).apply { setBackgroundColor(layer(tint, 62)) },
                 LinearLayout.LayoutParams(MATCH_PARENT, dp(1)).apply { topMargin = dp(6) })
             addView(text("¥${plan.price}", 14f, Color.WHITE, bold = true).apply {
                 maxLines = 1
-                setAutoSizeTextTypeUniformWithConfiguration(9, 14, 1, TypedValue.COMPLEX_UNIT_SP)
+                TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 9, 14, 1, TypedValue.COMPLEX_UNIT_SP)
             }, LinearLayout.LayoutParams(MATCH_PARENT, dp(23)))
         }
         addView(details, FrameLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, Gravity.BOTTOM))
@@ -633,7 +634,7 @@ internal class MembershipPage(
             addView(text(plan.title, 10f, ink, bold = true).apply {
                 maxLines = 1
                 setHorizontallyScrolling(false)
-                setAutoSizeTextTypeUniformWithConfiguration(8, 10, 1, TypedValue.COMPLEX_UNIT_SP)
+                TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 8, 10, 1, TypedValue.COMPLEX_UNIT_SP)
             }, LinearLayout.LayoutParams(MATCH_PARENT, dp(19)).apply {
                 topMargin = dp(if (plan.badge.isNotEmpty()) 6 else 3)
             })

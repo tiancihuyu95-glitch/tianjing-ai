@@ -49,7 +49,7 @@ In a second terminal, start an Android emulator and install the demo build.
 ./gradlew :androidApp:installDebug -PappDemo=true
 ```
 
-Open **天境 AI 演示** (`com.tianjing.ai.demo`). Accept the privacy screen, then sign in with `demo@example.test` or `13800000000` and verification code `123456`. Try a template, send a text message, or place a ¥0 demo membership order. The service returns a sample reply, stores demo data in memory, and simulates checkout locally. Restart the service to reset its data, then sign in again.
+Open **天境 AI 演示** (`com.tianjing.ai.demo`). Accept the privacy screen, then sign in with `demo@example.test` or `13800000000` and verification code `123456`. Try a template, send a text message or an image, open the image preview, or place a ¥0 demo membership order. The service returns a sample reply, stores demo data in memory, and simulates checkout locally. Restart the service to reset its data, then sign in again. [Demo API and runnable examples](docs/demo-api.md)
 
 For a USB-connected Android device, run `adb reverse tcp:8765 tcp:8765` and add `-PappApiUrl=http://127.0.0.1:8765` to the install command.
 
@@ -63,7 +63,7 @@ The client uses the project's configured API by default. Set the `appApiUrl` Gra
 
 ### Automated checks
 
-GitHub Actions builds a debug APK, runs Android unit tests and demo API tests, and runs Android Lint. The lint baseline records existing errors so new errors fail the check. Download the APK and reports from the workflow run. The official APK is signed separately for GitHub Releases.
+GitHub Actions builds a debug APK, runs Android unit tests and demo API tests, and runs Android Lint with errors treated as build failures. Download the APK and reports from the workflow run. The official APK is signed separately for GitHub Releases.
 
 ## Release build
 

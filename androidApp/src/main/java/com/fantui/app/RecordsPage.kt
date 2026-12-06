@@ -17,6 +17,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import androidx.appcompat.widget.AppCompatTextView
+import androidx.core.widget.TextViewCompat
 import kotlin.math.roundToInt
 
 internal enum class RecordCategory(val title: String, val path: String) {
@@ -250,7 +251,7 @@ private class RecordTabStrip(context: Context) : FrameLayout(context) {
             setHorizontallyScrolling(false)
             ellipsize = TextUtils.TruncateAt.END
             includeFontPadding = false
-            setAutoSizeTextTypeUniformWithConfiguration(8, 11, 1, TypedValue.COMPLEX_UNIT_SP)
+            TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 8, 11, 1, TypedValue.COMPLEX_UNIT_SP)
             setTextColor(labelColors)
             typeface = AppTypography.face(context, 500)
             isFocusable = true

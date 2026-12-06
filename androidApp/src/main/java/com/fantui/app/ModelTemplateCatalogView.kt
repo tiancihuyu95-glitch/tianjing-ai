@@ -42,6 +42,7 @@ import androidx.core.graphics.ColorUtils
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.doOnLayout
+import androidx.core.widget.TextViewCompat
 import com.bumptech.glide.Glide
 import kotlin.math.abs
 import kotlin.math.roundToInt
@@ -92,7 +93,7 @@ internal class ModelTemplateCatalogView(
         sections.forEach { category ->
             val button = catalogButton(category.title, 10f, muted, 650).apply {
                 setTextColor(selectionInk)
-                setAutoSizeTextTypeUniformWithConfiguration(8, 10, 1, TypedValue.COMPLEX_UNIT_SP)
+                TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 8, 10, 1, TypedValue.COMPLEX_UNIT_SP)
                 background = StateListDrawable().apply {
                     addState(intArrayOf(android.R.attr.state_selected), actionBackground())
                     addState(intArrayOf(), ripple(null, 22))
@@ -733,7 +734,7 @@ private class TemplateCoverCard(
                 if (dark) 0xfff4f4f4.toInt() else 0xff192842.toInt(), 700).apply {
                 maxLines = 2
                 ellipsize = TextUtils.TruncateAt.END
-                setAutoSizeTextTypeUniformWithConfiguration(10, 15, 1, TypedValue.COMPLEX_UNIT_SP)
+                TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 10, 15, 1, TypedValue.COMPLEX_UNIT_SP)
             }, LayoutParams(LayoutParams.MATCH_PARENT, px(26)))
             addView(catalogLabel(template.description, 11.5f,
                 if (dark) 0xffcecece.toInt() else 0xff52617c.toInt(), 450).apply {

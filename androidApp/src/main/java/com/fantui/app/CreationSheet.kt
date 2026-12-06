@@ -29,6 +29,8 @@ import android.widget.TextView
 import androidx.annotation.DrawableRes
 import androidx.appcompat.widget.AppCompatEditText
 import androidx.core.animation.doOnEnd
+import androidx.appcompat.widget.AppCompatImageView
+import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
@@ -360,7 +362,7 @@ internal class CreationSheet(
         gravity = Gravity.CENTER_VERTICAL
     }
 
-    private fun styledTitle(title: String) = object : TextView(context) {
+    private fun styledTitle(title: String) = object : AppCompatTextView(context) {
         override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
             super.onSizeChanged(w, h, oldw, oldh)
             if (h <= 0) return
@@ -400,7 +402,7 @@ internal class CreationSheet(
 
     private fun px(value: Int) = (value * context.resources.displayMetrics.density).roundToInt()
 
-    private class ArtworkView(context: Context, private val artWidth: Int, private val artHeight: Int) : ImageView(context) {
+    private class ArtworkView(context: Context, private val artWidth: Int, private val artHeight: Int) : AppCompatImageView(context) {
         init { scaleType = ScaleType.CENTER_CROP }
 
         override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {

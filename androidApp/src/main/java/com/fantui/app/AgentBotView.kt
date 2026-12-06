@@ -5,7 +5,7 @@ import android.content.Context
 import android.graphics.LightingColorFilter
 import android.graphics.drawable.AnimatedVectorDrawable
 import android.os.Build
-import android.widget.ImageView
+import androidx.appcompat.widget.AppCompatImageView
 
 internal enum class AgentBotLook(val label: String, val color: Int = 0) {
     CLASSIC("经典"), BLUE("天蓝", 0x2878ed), VIOLET("紫罗兰", 0x8755c8);
@@ -22,7 +22,7 @@ internal enum class AgentBotLook(val label: String, val color: Int = 0) {
     }
 }
 
-internal class AgentBotView(context: Context) : ImageView(context) {
+internal class AgentBotView(context: Context) : AppCompatImageView(context) {
     var animateInViewport = true
         set(value) { field = value; updateMotion() }
 

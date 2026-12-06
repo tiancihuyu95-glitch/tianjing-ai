@@ -11,11 +11,11 @@ import android.graphics.RadialGradient
 import android.graphics.Shader
 import android.os.Build
 import android.view.animation.PathInterpolator
-import android.widget.ImageView
+import androidx.appcompat.widget.AppCompatImageView
 import androidx.core.animation.doOnEnd
 import kotlin.math.hypot
 
-internal class LaunchArtworkView(context: Context) : ImageView(context) {
+internal class LaunchArtworkView(context: Context) : AppCompatImageView(context) {
     private val feather = 54f * resources.displayMetrics.density
     private val maskPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         xfermode = PorterDuffXfermode(PorterDuff.Mode.DST_OUT)

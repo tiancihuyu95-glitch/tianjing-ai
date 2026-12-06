@@ -26,7 +26,13 @@ internal data class CarrierDataLine(val subscription: Int, val enabled: Boolean)
             val subscription = SubscriptionManager.getDefaultDataSubscriptionId()
             val telephony = context.getSystemService(TelephonyManager::class.java)
             val enabled = if (subscription >= 0 && telephony != null && Build.VERSION.SDK_INT >= 26) {
-                runCatching { telephony.createForSubscriptionId(subscription).isDataEnabled }.getOrNull()
+                try {
+                    telephony.createForSubscriptionId(subscription).isDataEnabled
+                } catch (_: SecurityException) {
+                    null
+                } catch (_: UnsupportedOperationException) {
+                    null
+                }
             } else null
             // Android 7 and some older vendor builds lack a readable per-SIM telephony API.
             val resolver = context.contentResolver

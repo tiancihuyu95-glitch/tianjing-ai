@@ -112,7 +112,7 @@ internal class LoginActivity : AppCompatActivity() {
             includeFontPadding = false
             setPadding(dp(20), 0, dp(20), 0)
             minimumHeight = dp(48)
-            supportBackgroundTintList = null
+            ViewCompat.setBackgroundTintList(this, null)
             val pill = GradientDrawable(
                 GradientDrawable.Orientation.LEFT_RIGHT,
                 intArrayOf(0xff255de2.toInt(), 0xff4254d1.toInt()),

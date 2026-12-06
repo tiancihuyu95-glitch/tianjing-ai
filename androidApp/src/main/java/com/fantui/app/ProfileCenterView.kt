@@ -25,6 +25,7 @@ import androidx.core.graphics.ColorUtils
 import androidx.core.view.ViewCompat
 import androidx.core.view.doOnLayout
 import androidx.core.view.doOnPreDraw
+import androidx.core.widget.TextViewCompat
 import com.bumptech.glide.Glide
 import com.example.liquidglass.GlassMaterial
 import com.example.liquidglass.LiquidGlassView
@@ -310,7 +311,7 @@ internal class ProfileCenterView(
             val value = text("0", if (isCreditBalance) 15f else 18f, ink, bold = true).apply {
                 gravity = Gravity.CENTER
                 maxLines = 1
-                if (isCreditBalance) setAutoSizeTextTypeUniformWithConfiguration(8, 15, 1, TypedValue.COMPLEX_UNIT_SP)
+                if (isCreditBalance) TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(this, 8, 15, 1, TypedValue.COMPLEX_UNIT_SP)
             }
             metrics[title] = value
             addView(value, LinearLayout.LayoutParams(MATCH_PARENT, dp(28)))

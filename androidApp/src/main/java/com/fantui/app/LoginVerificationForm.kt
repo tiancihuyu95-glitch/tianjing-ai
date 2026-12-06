@@ -29,6 +29,7 @@ import androidx.annotation.StringRes
 import androidx.appcompat.widget.AppCompatButton
 import androidx.appcompat.widget.AppCompatCheckBox
 import androidx.appcompat.widget.AppCompatEditText
+import androidx.core.view.ViewCompat
 import androidx.core.widget.doAfterTextChanged
 
 private const val CODE_LENGTH = 6
@@ -196,7 +197,7 @@ internal class LoginVerificationForm(
             setTextColor(ink)
             setHintTextColor(muted)
             setPadding(0, 0, 0, 0)
-            supportBackgroundTintList = null
+            ViewCompat.setBackgroundTintList(this, null)
             background = null
             setOnFocusChangeListener { _, hasFocus -> addressField.background = fieldBackground(hasFocus) }
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
@@ -449,7 +450,7 @@ internal class LoginVerificationForm(
         minWidth = 0
         minimumWidth = 0
         minimumHeight = 0
-        supportBackgroundTintList = null
+        ViewCompat.setBackgroundTintList(this, null)
     }
 
     private fun row(height: Int = LinearLayout.LayoutParams.WRAP_CONTENT, top: Int = 0) =
