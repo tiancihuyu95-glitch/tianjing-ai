@@ -67,6 +67,7 @@
     <string name="invite_code_label">邀请码</string>
     <string name="invite_code_unassigned">暂未分配</string>
     <string name="privacy_agreement_title">隐私协议</string>
+    <string name="privacy_demo_body">你正在使用天境 AI 演示版。请使用示例账号和测试内容。默认连接本机演示 API，聊天和订单数据保存在演示服务的内存中。重启演示服务会清空数据。</string>
     <string name="privacy_agreement_body">进入天境AI前，请阅读当前版本的隐私说明。\n\n进入「我的」时，天境AI通过 MobTech 秒验和运营商预取本机号码。确认一键登录后，服务器才会获取完整手机号。获取短信验证码时，天境AI会将你填写的手机号提交给阿里云发送验证码，邮箱登录使用你填写的邮箱。\n\n昵称、头像、性别、登录设备型号和 IP 地址保存在服务器。外观设置保存在本机。你提交的意见反馈会发送到服务器。\n\n麦克风、相机、照片和通知等权限由你在系统提示中选择，也可以在系统设置中管理。\n\n当你使用分享功能时，由你通过系统面板选择接收方。\n\n指纹图案用于长按确认。确认后，本机记录你同意的协议版本。</string>
     <string name="privacy_decline">不同意退出</string>
     <string name="privacy_accept">同意接收协议</string>

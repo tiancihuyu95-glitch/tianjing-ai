@@ -298,7 +298,9 @@ class KuiklyRenderActivity : AppCompatActivity(), KuiklyRenderViewBaseDelegatorD
             }
             if (resumed && showRecent && recentConversations?.visibility != View.VISIBLE) recentConversations?.refresh()
             recentConversations?.visibility = if (showRecent) View.VISIBLE else View.GONE
-            if (showProfile && AccountApi.token(this).isEmpty()) MobileVerification.prepare(this)
+            if (!BuildConfig.IS_DEMO && showProfile && AccountApi.token(this).isEmpty()) {
+                MobileVerification.prepare(this)
+            }
             profileCenter?.visibility = if (showProfile) View.VISIBLE else View.GONE
             modelsPage?.visibility = if (showModels) View.VISIBLE else View.GONE
             hrContainerView.visibility = if (showRecent || showProfile || showModels || showCourses) View.INVISIBLE else View.VISIBLE

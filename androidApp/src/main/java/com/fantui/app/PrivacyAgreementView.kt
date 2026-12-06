@@ -88,7 +88,8 @@ internal class PrivacyAgreementView(
                 addView(text(R.string.privacy_agreement_title, 24f, ink, 750).apply {
                     ViewCompat.setAccessibilityHeading(this, true)
                 }, row(12))
-                addView(text(R.string.privacy_agreement_body, 15f, ink, 400).apply {
+                val privacyBody = if (BuildConfig.IS_DEMO) R.string.privacy_demo_body else R.string.privacy_agreement_body
+                addView(text(privacyBody, 15f, ink, 400).apply {
                     setLineSpacing(dp(3).toFloat(), 1f)
                 }, row(12))
                 addView(Space(context), LayoutParams(1, 0, 1f))
