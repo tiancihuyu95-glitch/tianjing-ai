@@ -1,0 +1,23 @@
+name: Feature request / 功能建议
+description: Suggest an improvement to the client, local demo, or developer workflow.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case / 问题或使用场景
+      description: Describe the task you are trying to complete and where you get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 建议的交互或行为
+      description: Explain what you would like to happen and how you would use it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充信息
+      description: Include mockups, examples, or related issues if they help explain the request.

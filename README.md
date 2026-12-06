@@ -92,6 +92,10 @@ The release APK is written to `androidApp/build/outputs/apk/release/`. Keep sign
 | [`static_server/`](static_server/) | Local Kuikly development server |
 | [`dev/`](dev/) | Local demo API and its tests |
 
+## Contributing
+
+[Report a bug or request a feature](https://github.com/tiancihuyu95-glitch/tianjing-ai/issues/new/choose) · [Open issues](https://github.com/tiancihuyu95-glitch/tianjing-ai/issues) · [Contribution guide](CONTRIBUTING.md) · [Development roadmap](ROADMAP.md)
+
 ## License
 
 Geek Fox licenses the original SkyRealm AI client source code in this repository under the [MIT License](LICENSE). Third-party code and dependencies retain their own licenses. Branding, icons, screenshots, videos, fonts, and promotional materials follow their respective rights holders' terms.

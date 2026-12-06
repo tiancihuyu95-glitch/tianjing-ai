@@ -1,0 +1,31 @@
+name: Bug report / 问题反馈
+description: Report a reproducible problem in the app or local demo.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Use sample inputs and remove account details, credentials, and private chats from logs or screenshots.
+  - type: input
+    id: environment
+    attributes:
+      label: App and Android version / App 与系统版本
+      description: Include the app version or commit, device or emulator, and Android version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Include the starting screen and whether you used the local demo.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior / 预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or relevant logs / 截图或日志

@@ -92,6 +92,10 @@ storePassword=your-store-password
 | [`static_server/`](static_server/) | Kuikly 本地调试服务 |
 | [`dev/`](dev/) | 本地演示 API 与测试 |
 
+## 参与贡献
+
+[反馈问题或建议](https://github.com/tiancihuyu95-glitch/tianjing-ai/issues/new/choose) · [查看 Issues](https://github.com/tiancihuyu95-glitch/tianjing-ai/issues) · [贡献指南](docs/CONTRIBUTING.zh-CN.md) · [开发路线图](docs/ROADMAP.zh-CN.md)
+
 ## 开源协议
 
 本仓库中天境 AI 的自有客户端源码由 Geek Fox 依照 [MIT License](LICENSE) 授权。第三方代码与依赖沿用各自的许可。品牌标识、图标、截图、视频、字体及推广素材适用各权利方的授权条款。
