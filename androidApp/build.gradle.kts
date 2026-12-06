@@ -20,7 +20,9 @@ android {
         applicationId = "com.tianjing.ai"
         minSdk = 24
         targetSdk = 34
+        manifestPlaceholders["appLabel"] = "@string/app_name"
         buildConfigField("String", "API_BASE_OVERRIDE", "\"\"")
+        buildConfigField("boolean", "IS_DEMO", "false")
         versionCode = 200
         versionName = "2.0"
         buildConfigField("String", "BUILD_DATE", "\"20261129\"")
@@ -42,7 +44,14 @@ android {
     }
     buildTypes {
         getByName("debug") {
-            val api = providers.gradleProperty("appApiUrl").orElse("").get().trimEnd('/')
+            val demo = providers.gradleProperty("appDemo").orNull == "true"
+            buildConfigField("boolean", "IS_DEMO", demo.toString())
+            if (demo) {
+                applicationIdSuffix = ".demo"
+                manifestPlaceholders["appLabel"] = "天境 AI 演示"
+            }
+            val defaultApi = if (demo) "http://10.0.2.2:8765" else ""
+            val api = providers.gradleProperty("appApiUrl").orElse(defaultApi).get().trimEnd('/')
             buildConfigField("String", "API_BASE_OVERRIDE", "\"$api\"")
         }
         getByName("release") {
@@ -56,6 +65,9 @@ android {
     }
     kotlinOptions {
         jvmTarget = "11"
+    }
+    lint {
+        baseline = file("lint-baseline.xml")
     }
 }
 

@@ -4,6 +4,8 @@
 
 天境 AI 是一款面向短视频、图文和文案创作的 AI 助手。可以从创作模板开始，也可以直接发起对话，结合文字、图片和视频整理创作想法。
 
+[下载正式签名 APK](https://github.com/tiancihuyu95-glitch/tianjing-ai/releases/latest) · [Android 自动构建与检查](https://github.com/tiancihuyu95-glitch/tianjing-ai/actions/workflows/android-ci.yml)
+
 - **创作模板** · 按分类浏览或搜索模板，从模板详情进入创作对话。
 - **多媒体对话** · 发送图片和视频，在对话内查看上传进度，打开独立预览页。
 - **个人中心** · 登录后管理个人资料、查看通知、使用邀请码或兑换码，以及查看会员套餐和权益。
@@ -33,6 +35,24 @@ cd tianjing-ai
 
 调试 APK 位于 `androidApp/build/outputs/apk/debug/`。使用命令行构建时，可通过 `ANDROID_HOME` 或根目录 `local.properties` 中的 `sdk.dir` 指定本机 Android SDK 路径。
 
+### 运行本地演示
+
+使用 Python 3.10 或更高版本，在仓库根目录启动演示 API，并保持终端运行。
+
+```bash
+python3 dev/mock_api.py
+```
+
+打开 Android 模拟器，在另一个终端安装演示版。
+
+```bash
+./gradlew :androidApp:installDebug -PappDemo=true
+```
+
+打开 **天境 AI 演示**（`com.tianjing.ai.demo`），同意隐私提示后，使用 `demo@example.test` 或 `13800000000` 登录，验证码为 `123456`。可进入模板、发送文本消息或体验 ¥0 演示会员订单。服务返回示例回复、在内存中保存演示数据，并在本地模拟结算。重启服务可清空数据，之后重新登录即可。
+
+如果使用 USB 连接的 Android 设备，先运行 `adb reverse tcp:8765 tcp:8765`，再在安装命令后加上 `-PappApiUrl=http://127.0.0.1:8765`。
+
 ### 联调后端
 
 客户端默认使用项目配置的 API。调试包可通过 Gradle 属性 `appApiUrl` 指向联调环境，登录验证、AI 回复、会员和支付等功能依赖对应的后端服务。
@@ -40,6 +60,10 @@ cd tianjing-ai
 ```bash
 ./gradlew :androidApp:assembleDebug -PappApiUrl=https://your-api.example.com
 ```
+
+### 自动化检查
+
+GitHub Actions 自动构建调试 APK、运行 Android 单元测试和演示 API 测试，并执行 Android Lint。Lint 基线记录现有错误，新增的错误会使检查失败。每次运行都可下载构建产物和检查报告。GitHub Releases 提供单独签名的正式 APK。
 
 ## 正式包构建
 
@@ -66,38 +90,12 @@ storePassword=your-store-password
 | [`iosApp/`](iosApp/) | iOS 工程 |
 | [`ohosApp/`](ohosApp/) | HarmonyOS 工程 |
 | [`static_server/`](static_server/) | Kuikly 本地调试服务 |
+| [`dev/`](dev/) | 本地演示 API 与测试 |
 
 ## 开源协议
 
 本仓库中天境 AI 的自有客户端源码由 Geek Fox 依照 [MIT License](LICENSE) 授权。第三方代码与依赖沿用各自的许可。品牌标识、图标、截图、视频、字体及推广素材适用各权利方的授权条款。
 
-## 游侠汇
+---
 
-**`AD`** · 广告
-
-游侠汇是一个面向应用和游戏爱好者的移动社区。你可以从每日精选、专题和热门下载里找到适合工作、学习和娱乐的应用，也可以到论坛分享使用经验，参与安卓、软件、游戏、数码和摄影等话题。
-
-互动和系统通知集中在消息页，个人主页可以浏览图文、回复与合集。签到和完成任务可积累**侠义值**，用于提升等级和解锁对应权益。在「我的装扮」中，可以查看已拥有的装扮，浏览和试戴头像框、勋章等个性化饰品。
-
-[游侠汇官网](https://uxhui.cc/)
-
-### 应用发现与社区
-
-| 首页 | 应用 | 社区 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/home.png" alt="游侠汇首页的每日精选与专题" width="240"> | <img src="docs/screenshots/youxiahui/apps.png" alt="游侠汇应用页的分类与推荐" width="240"> | <img src="docs/screenshots/youxiahui/community.png" alt="游侠汇社区的版块与热门话题" width="240"> |
-| 搜索应用、文章或用户，在首页查看每日精选、专题推荐和热门下载。 | 在最新、应用和游戏之间切换，按分类查看推荐并安装感兴趣的应用。 | 进入安卓交流、软件分享、游戏等版块，也可以从热榜找到正在讨论的话题。 |
-
-### 消息与个人主页
-
-| 消息 | 我的 | 侧边栏 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/messages.png" alt="游侠汇消息页的通知分类与对话列表" width="240"> | <img src="docs/screenshots/youxiahui/profile.png" alt="游侠汇个人主页的资料与内容栏目" width="240"> | <img src="docs/screenshots/youxiahui/sidebar.png" alt="游侠汇侧边栏的常用入口和社区工具" width="240"> |
-| 集中查看互动、系统通知、访客记录和私聊对话。 | 编辑个人资料，在图文、回复、浏览历史和合集之间切换。 | 快速打开钱包、券包、下载和成就，也能找到帮助反馈与社区工具。 |
-
-### 侠义值与个性装扮
-
-| 侠义值 | 任务中心 | 我的装扮 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/chivalry.png" alt="游侠汇侠义等级、升级进度与权益" width="240"> | <img src="docs/screenshots/youxiahui/task-center.png" alt="游侠汇任务中心的签到日历与任务列表" width="240"> | <img src="docs/screenshots/youxiahui/wardrobe.png" alt="游侠汇装扮图鉴的分类与预览区域" width="240"> |
-| 查看当前等级、距离下一等级还差多少侠义值，以及各等级可解锁的权益。 | 在「江湖驿站」查看本周签到记录、领取签到奖励，并浏览新手和日常任务。 | 在装扮图鉴里查看头像框、勋章、炫彩昵称和资料卡，预览装扮效果及已拥有的款式。 |
+[游侠汇项目展示](docs/youxiahui.zh-CN.md)

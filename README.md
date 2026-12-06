@@ -4,6 +4,8 @@
 
 SkyRealm AI is a creative assistant for short videos, visual posts, and copywriting. Start with a template or open a new chat to develop ideas using text, images, and video.
 
+[Download the signed APK](https://github.com/tiancihuyu95-glitch/tianjing-ai/releases/latest) · [Android build and test results](https://github.com/tiancihuyu95-glitch/tianjing-ai/actions/workflows/android-ci.yml)
+
 - **Creative templates** — Browse by category or search for a template, then start a chat from its detail page.
 - **Multimedia chat** — Send images and videos, track uploads in the chat, and open attachments in a dedicated preview.
 - **Profile** — Sign in to manage your profile, check notifications, use invitation or redemption codes, and browse membership plans and benefits.
@@ -33,6 +35,24 @@ cd tianjing-ai
 
 The debug APK is written to `androidApp/build/outputs/apk/debug/`. For command-line builds, set the Android SDK path with `ANDROID_HOME` or the `sdk.dir` property in the root `local.properties` file.
 
+### Run the local demo
+
+Start the demo API from the repository root with Python 3.10 or later, and leave it running.
+
+```bash
+python3 dev/mock_api.py
+```
+
+In a second terminal, start an Android emulator and install the demo build.
+
+```bash
+./gradlew :androidApp:installDebug -PappDemo=true
+```
+
+Open **天境 AI 演示** (`com.tianjing.ai.demo`). Accept the privacy screen, then sign in with `demo@example.test` or `13800000000` and verification code `123456`. Try a template, send a text message, or place a ¥0 demo membership order. The service returns a sample reply, stores demo data in memory, and simulates checkout locally. Restart the service to reset its data, then sign in again.
+
+For a USB-connected Android device, run `adb reverse tcp:8765 tcp:8765` and add `-PappApiUrl=http://127.0.0.1:8765` to the install command.
+
 ### Backend integration
 
 The client uses the project's configured API by default. Set the `appApiUrl` Gradle property to point the debug build at a test environment. Sign-in verification, AI replies, membership, and payments depend on the corresponding backend services.
@@ -40,6 +60,10 @@ The client uses the project's configured API by default. Set the `appApiUrl` Gra
 ```bash
 ./gradlew :androidApp:assembleDebug -PappApiUrl=https://your-api.example.com
 ```
+
+### Automated checks
+
+GitHub Actions builds a debug APK, runs Android unit tests and demo API tests, and runs Android Lint. The lint baseline records existing errors so new errors fail the check. Download the APK and reports from the workflow run. The official APK is signed separately for GitHub Releases.
 
 ## Release build
 
@@ -66,38 +90,12 @@ The release APK is written to `androidApp/build/outputs/apk/release/`. Keep sign
 | [`iosApp/`](iosApp/) | iOS project |
 | [`ohosApp/`](ohosApp/) | HarmonyOS project |
 | [`static_server/`](static_server/) | Local Kuikly development server |
+| [`dev/`](dev/) | Local demo API and its tests |
 
 ## License
 
 Geek Fox licenses the original SkyRealm AI client source code in this repository under the [MIT License](LICENSE). Third-party code and dependencies retain their own licenses. Branding, icons, screenshots, videos, fonts, and promotional materials follow their respective rights holders' terms.
 
-## Youxiahui (游侠汇)
+---
 
-**`AD`** · Advertisement
-
-Youxiahui is a mobile community for discovering apps and games and sharing what you find. Daily picks and curated collections help you find software for work, study, and entertainment. The community brings together discussions on Android, software, gaming, digital technology, and photography.
-
-The app connects discovery with everyday community activity. You can follow discussions, check replies and system notices in the inbox, and browse posts, replies, and collections from the profile. Check-ins and tasks earn **Chivalry Points** (侠义值), which count toward levels and benefits. The wardrobe lets you browse and preview avatar frames, medals, and other profile decorations.
-
-[Official website](https://uxhui.cc/)
-
-### Discover apps and conversations
-
-| Home | App discovery | Community |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/home.png" alt="Youxiahui home with daily picks and curated collections" width="240"> | <img src="docs/screenshots/youxiahui/apps.png" alt="Youxiahui app recommendations and categories" width="240"> | <img src="docs/screenshots/youxiahui/community.png" alt="Youxiahui community topics and discussions" width="240"> |
-| Search across apps, articles, and users. The home feed brings together daily picks, featured collections, and popular downloads. | Switch between recent listings, apps, and games. Browse by category and install from a recommendation. | Jump into a topic board, see what people are discussing, or browse the community rankings. |
-
-### Messages and profile
-
-| Inbox | Profile | Sidebar |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/messages.png" alt="Youxiahui inbox with notification categories and conversations" width="240"> | <img src="docs/screenshots/youxiahui/profile.png" alt="Youxiahui profile with social activity and content tabs" width="240"> | <img src="docs/screenshots/youxiahui/sidebar.png" alt="Youxiahui sidebar with shortcuts and community tools" width="240"> |
-| Check interactions, system notices, profile visits, and private conversations in one place. | Edit your profile and switch between posts, replies, browsing history, and collections. | Open wallet and coupons, find downloads or achievements, and reach help and community tools. |
-
-### Progress and customization
-
-| Chivalry Points | Task center | Wardrobe |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/youxiahui/chivalry.png" alt="Youxiahui Chivalry Points level, progress, and benefits" width="240"> | <img src="docs/screenshots/youxiahui/task-center.png" alt="Youxiahui weekly check-in calendar and task list" width="240"> | <img src="docs/screenshots/youxiahui/wardrobe.png" alt="Youxiahui wardrobe with profile decoration categories and preview" width="240"> |
-| See your current level, how many points you need for the next one, and which benefits each level unlocks. | See your weekly check-in record, claim check-in rewards, and find beginner and daily tasks. | Browse avatar frames, medals, colorful nicknames, and profile cards. Preview decorations and see which ones you own. |
+[Youxiahui showcase](docs/youxiahui.md)

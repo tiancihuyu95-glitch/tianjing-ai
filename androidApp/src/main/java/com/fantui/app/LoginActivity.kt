@@ -37,7 +37,7 @@ internal class LoginActivity : AppCompatActivity() {
     private var introduction: ValueAnimator? = null
     private var verificationForm: LoginVerificationForm? = null
 
-    private val verification get() = intent.getBooleanExtra(EXTRA_VERIFICATION, false)
+    private val verification get() = BuildConfig.IS_DEMO || intent.getBooleanExtra(EXTRA_VERIFICATION, false)
     private val ink get() = getColor(R.color.login_primary)
     private val muted get() = getColor(R.color.login_secondary)
     private val accent get() = getColor(R.color.login_accent)
