@@ -67,6 +67,10 @@ The release APK is written to `androidApp/build/outputs/apk/release/`. Keep sign
 | [`ohosApp/`](ohosApp/) | HarmonyOS project |
 | [`static_server/`](static_server/) | Local Kuikly development server |
 
+## License
+
+Geek Fox licenses the original SkyRealm AI client source code in this repository under the [MIT License](LICENSE). Third-party code and dependencies retain their own licenses. Branding, icons, screenshots, videos, fonts, and promotional materials follow their respective rights holders' terms.
+
 ## Youxiahui (游侠汇)
 
 **`AD`** · Advertisement

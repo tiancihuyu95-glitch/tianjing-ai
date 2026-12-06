@@ -67,6 +67,10 @@ storePassword=your-store-password
 | [`ohosApp/`](ohosApp/) | HarmonyOS 工程 |
 | [`static_server/`](static_server/) | Kuikly 本地调试服务 |
 
+## 开源协议
+
+本仓库中天境 AI 的自有客户端源码由 Geek Fox 依照 [MIT License](LICENSE) 授权。第三方代码与依赖沿用各自的许可。品牌标识、图标、截图、视频、字体及推广素材适用各权利方的授权条款。
+
 ## 游侠汇
 
 **`AD`** · 广告
