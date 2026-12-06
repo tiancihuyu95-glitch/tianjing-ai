@@ -66,3 +66,11 @@ The release APK is written to `androidApp/build/outputs/apk/release/`. Keep sign
 | [`iosApp/`](iosApp/) | iOS project |
 | [`ohosApp/`](ohosApp/) | HarmonyOS project |
 | [`static_server/`](static_server/) | Local Kuikly development server |
+
+## Youxiahui (游侠汇)
+
+Youxiahui is an app discovery and community platform for finding apps and games, exploring curated collections, and joining discussions about software, gaming, and digital technology. [Official website](https://uxhui.cc/)
+
+| Home | App discovery | Community |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/youxiahui/home.png" alt="Youxiahui home with daily picks and curated collections" width="240"> | <img src="docs/screenshots/youxiahui/apps.png" alt="Youxiahui app recommendations and categories" width="240"> | <img src="docs/screenshots/youxiahui/community.png" alt="Youxiahui community topics and discussions" width="240"> |

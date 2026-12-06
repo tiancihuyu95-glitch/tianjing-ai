@@ -66,3 +66,11 @@ storePassword=your-store-password
 | [`iosApp/`](iosApp/) | iOS 工程 |
 | [`ohosApp/`](ohosApp/) | HarmonyOS 工程 |
 | [`static_server/`](static_server/) | Kuikly 本地调试服务 |
+
+## 游侠汇
+
+游侠汇是一个应用发现与交流社区，可以浏览应用和游戏、查看每日精选与专题，也可以参与软件分享、游戏和数码科技讨论。[游侠汇官网](https://uxhui.cc/)
+
+| 首页 | 应用 | 社区 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/youxiahui/home.png" alt="游侠汇首页的每日精选与专题" width="240"> | <img src="docs/screenshots/youxiahui/apps.png" alt="游侠汇应用页的分类与推荐" width="240"> | <img src="docs/screenshots/youxiahui/community.png" alt="游侠汇社区的版块与热门话题" width="240"> |
